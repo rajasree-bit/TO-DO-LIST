@@ -1,0 +1,28 @@
+const form=document.querySelector("form");
+const input=document.querySelector("input");
+
+form.addEventListener("submit",(e)=>{
+    e.preventDefault()
+    const list=document.createElement("span");
+    list.textContent=input.value.trim();
+    if(input.value.trim()=="")
+        return
+    const done=document.createElement("button")
+    done.textContent="Done"
+    done.style.marginLeft="50px"
+    done.style.marginRight="50px"
+    const del=document.createElement("button")
+    const task=document.createElement("div")
+    del.textContent="Delete"
+    task.append(list,done,del)
+    points.append(task)
+    console.log(input.value)
+    del.addEventListener("click",()=>{
+        task.remove()
+    })
+    done.addEventListener("click",()=>{
+        list.style.textDecoration="line-through"
+        list.style.color="yellow"
+    })
+    form.reset()
+})

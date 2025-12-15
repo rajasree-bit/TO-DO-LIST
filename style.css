@@ -1,0 +1,27 @@
+#parent{
+    font-size: 30px;
+    color: azure;
+    background-color: blueviolet;
+    margin-left: 20px;
+}
+body{
+    background-color: blueviolet;
+}
+input{
+    margin-left: 10px;
+    height: 20px;
+    width: 300px;
+    border-radius: 5px;
+    border-style: solid;
+    border-color: rgb(250, 245, 241);
+}
+#button{
+    
+    width: 25px;
+    border-radius: 5px;
+    border-style: solid;
+    border-color: azure;
+    color: blueviolet;
+    font-size: 15px;
+    font-weight: bold;
+}
